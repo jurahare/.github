@@ -1,8 +1,8 @@
 # JuraHare
 
-> For Chinese version, please see the [website homepage]([https://lex-hare.github.io/](https://jurahare.org/)).
+> For Chinese version, please see the website homepage [dev.jurahare.org](https://dev.jurahare.org/).
 > 
-> 中文版請參照 [網站首頁](https://jurahare.org/)。
+> 中文版請參照 [網站首頁](https://dev.jurahare.org/)。
 
 **Open legal learning and research for Taiwan.**
 
@@ -12,14 +12,14 @@ Our projects aim to make legal information more accessible, reusable, and useful
 
 ## Projects
 
-### [statute-reader](https://jurahare.org/statute-reader)
+### [statute-reader](https://dev.jurahare.org/statute-reader)
 
 A fast, static web reader for Taiwanese statutes commonly used in national exams, with content retrieved from the official Laws & Regulations Database.
 
 ### Legal Citation CSLs
 
  - `taiwan-law-journals-citation`: Taiwan's _Law Journals Citation Style Guide_ (under constructing)
-   - [Law Journals Citation Style Guide: Reader](https://jurahare.org/taiwan-law-journals-citation-reader)
+   - [Law Journals Citation Style Guide: Reader](https://dev.jurahare.org/taiwan-law-journals-citation-reader)
    - [Law Journals Citation Style Guide: CSL](https://github.com/jurahare/taiwan-law-journals-csl)
  - [_Public Law_ CSL](https://github.com/jurahare/public-law-csl)
 
