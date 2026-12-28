@@ -18,7 +18,7 @@ A fast, static web reader for Taiwanese statutes commonly used in national exams
 
 ### Legal Citation CSLs
 
- - `taiwan-law-journals-citation`: Taiwan's _Law Journals Citation Style Guide_ (under constructing)
+ - `taiwan-law-journals-citation`: Taiwan's _Law Journals Citation Style Guide_
    - [Law Journals Citation Style Guide: Reader](https://dev.jurahare.org/taiwan-law-journals-citation-reader)
    - [Law Journals Citation Style Guide: CSL](https://github.com/jurahare/taiwan-law-journals-citation-csl)
    - [Law Journals Citation Style Guide: Data](https://github.com/jurahare/taiwan-law-journals-citation-data) (structured JSON, for developers)
